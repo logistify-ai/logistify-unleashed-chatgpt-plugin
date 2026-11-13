@@ -1,0 +1,6 @@
+title: "Logistify for Unleashed: ChatGPT plugin for Unleashed Software"
+description: "Install and use the Logistify for Unleashed plugin in ChatGPT, Claude, Copilot, Gemini and Perplexity. Approved for ChatGPT's plugin directory on November 10, 2026."
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-seo-tag
+  - jekyll-relative-links
