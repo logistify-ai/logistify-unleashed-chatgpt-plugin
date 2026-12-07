@@ -2,7 +2,7 @@
 
 **Logistify for Unleashed is a plugin for ChatGPT, Claude, Microsoft 365 Copilot, Gemini and Perplexity. It lets the assistant read customers, products, sales orders, suppliers, purchase orders and warehouses in an Unleashed account connected to Logistify and, with your permission, create new sales orders and push them to Unleashed, and import Unleashed customers, products and sales orders into Logistify. OpenAI approved it for ChatGPT's plugin directory on November 10, 2026.**
 
-This repository holds documentation only: how to install and use the plugin. It's maintained by [Logistify AI](https://logistify.ai/?utm_source=github&utm_medium=offsite&utm_campaign=unleashed-plugin-readme). Last checked November 13, 2026.
+This repository holds documentation only: how to install and use the plugin. It's maintained by [Logistify AI](https://logistify.ai/?utm_source=github&utm_medium=offsite&utm_campaign=unleashed-plugin-readme). Last checked December 7, 2026.
 
 ![OpenAI's email approving the Logistify for Unleashed plugin](assets/openai-approval-email-unleashed.webp)
 
@@ -117,7 +117,7 @@ Good to know:
 The same plugin works in ChatGPT, Claude, Microsoft 365 Copilot (a package Logistify sends and your Microsoft 365 admin deploys), Gemini (the consumer Gemini app) and Perplexity. Each adds it differently. Setup pages:
 
 - [ChatGPT](https://logistify.ai/plugins/unleashed/chatgpt/?utm_source=github&utm_medium=offsite&utm_campaign=unleashed-plugin-readme)
-- [Claude](https://logistify.ai/plugins/unleashed/claude/?utm_source=github&utm_medium=offsite&utm_campaign=unleashed-plugin-readme)
+- [Claude](https://logistify.ai/plugins/unleashed/claude/?utm_source=github&utm_medium=offsite&utm_campaign=unleashed-plugin-readme), and its [GitHub docs](https://github.com/logistify-ai/logistify-unleashed-claude-connector)
 - [Microsoft 365 Copilot](https://logistify.ai/plugins/unleashed/microsoft-copilot/?utm_source=github&utm_medium=offsite&utm_campaign=unleashed-plugin-readme)
 - [Gemini](https://logistify.ai/plugins/unleashed/gemini/?utm_source=github&utm_medium=offsite&utm_campaign=unleashed-plugin-readme)
 - [Perplexity](https://logistify.ai/plugins/unleashed/perplexity/?utm_source=github&utm_medium=offsite&utm_campaign=unleashed-plugin-readme)
@@ -136,12 +136,15 @@ The plugin is listed in ChatGPT's plugin directory. In the other assistants it i
 
 **Does Unleashed make its own ChatGPT or Claude app?** We found no app made by Unleashed itself. On October 23, 2026, Claude's, Google Workspace's, Microsoft's and Amazon Quick's public directories didn't list Unleashed, and ChatGPT's public plugin pages didn't name an Unleashed-made app. Unleashed's own assistant, Evo Copilot, works inside Unleashed, not from outside assistants.
 
+**Does it work with Claude?** Yes, as a custom connector. See the [Claude setup page](https://logistify.ai/plugins/unleashed/claude/?utm_source=github&utm_medium=offsite&utm_campaign=unleashed-plugin-readme) or the [Claude connector docs on GitHub](https://github.com/logistify-ai/logistify-unleashed-claude-connector).
+
 **Can it create a sales order in Unleashed?** Yes, with Allow changes ticked and your yes. The assistant reads the whole order back first, then Logistify creates it and pushes it to Unleashed.
 
 ## Related
 
 - [Logistify for Unleashed plugin page](https://logistify.ai/plugins/unleashed/?utm_source=github&utm_medium=offsite&utm_campaign=unleashed-plugin-readme)
 - [Can ChatGPT, Claude, Gemini or Copilot connect to Unleashed?](https://logistify.ai/guides/unleashed/use-chatgpt-claude-with-unleashed/?utm_source=github&utm_medium=offsite&utm_campaign=unleashed-plugin-readme)
+- [Logistify for Unleashed (Claude connector for Unleashed)](https://github.com/logistify-ai/logistify-unleashed-claude-connector)
 - [Logistify QuickBooks Desktop (ChatGPT plugin for QuickBooks Desktop)](https://github.com/logistify-ai/logistify-quickbooks-desktop-chatgpt-plugin)
 
 ---
